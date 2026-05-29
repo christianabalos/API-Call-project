@@ -6,53 +6,91 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
+# API Call Project
 
-## About Laravel
+## Full Name
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Christian Abalos
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Project Title
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Student API CRUD using Laravel
 
-## Learning Laravel
+## Project Description
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+This project is a Laravel-based REST API that performs CRUD (Create, Read, Update, and Delete) operations for student records. The API supports HTTP methods such as GET, POST, PUT, PATCH, and DELETE. Postman was used to test and demonstrate all API endpoints.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Setup Instructions
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 1. Clone the Repository
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/christianabalos/API-Call-project.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 2. Open the Project Folder
 
-## Contributing
+```bash
+cd API-Call-project
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 3. Install Dependencies
 
-## Code of Conduct
+```bash
+composer install
+npm install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 4. Configure Environment File
 
-## Security Vulnerabilities
+Copy the example environment file:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+cp .env.example .env
+```
 
-## License
+Update the database configuration in `.env`.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 5. Create Database
+
+Create a MySQL database named:
+
+```sql
+CREATE DATABASE api_call;
+```
+
+### 6. Run Migrations
+
+```bash
+php artisan migrate
+```
+
+### 7. Start the Laravel Server
+
+```bash
+php artisan serve
+```
+
+### 8. Test API Endpoints Using Postman
+
+Available Endpoints:
+
+* GET `/api/students`
+* GET `/api/students/{id}`
+* POST `/api/students`
+* PUT `/api/students/{id}`
+* PATCH `/api/students/{id}`
+* DELETE `/api/students/{id}`
+
+## Screen Recording Demonstration
+
+Google Drive Link:
+
+https://drive.google.com/drive/folders/1yDdT52U-j-h9zfk9qStbF4xBeoS14tTc?usp=drive_link
+
+## GitHub Repository
+
+Repository Link:
+
+https://github.com/christianabalos/API-Call-project
+
